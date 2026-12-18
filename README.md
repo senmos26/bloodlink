@@ -16,7 +16,7 @@ Application de mise en relation entre donneurs de sang et centres de transfusion
 ## Architecture monorepo
 
 ```
-Boold_link/
+bloodlink/
 ├── mobile_app/              # Application mobile donneur (Expo SDK 54)
 │   ├── app/                 # Écrans Expo Router
 │   │   ├── (auth)/          # Login, register, verify-otp
@@ -87,7 +87,7 @@ Boold_link/
 ### 1. Installation
 
 ```bash
-cd Boold_link
+cd bloodlink
 
 # Mobile
 cd mobile_app && npm install
